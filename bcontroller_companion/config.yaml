@@ -4,7 +4,7 @@ slug: "bcontroller_companion"
 description: >-
   Companion add-on for BController integration.
   Installs and updates the custom integration and frontend assets automatically.
-url: "https://github.com/Jerry0022/homeassistant-bcontroller"
+url: "https://github.com/JerryT2T/homeassistant-bcontroller"
 startup: once
 boot: auto
 init: false

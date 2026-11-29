@@ -1,5 +1,7 @@
 # BController
 
+**Version: 0.1.0**
+
 Autonomous crypto spot trading for Home Assistant using Claude AI.
 
 ## Features
