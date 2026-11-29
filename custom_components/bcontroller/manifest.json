@@ -1,13 +1,13 @@
 {
   "domain": "bcontroller",
   "name": "BController",
-  "codeowners": ["@Jerry0022"],
+  "codeowners": ["@JerryT2T"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/Jerry0022/homeassistant-bcontroller",
+  "documentation": "https://github.com/JerryT2T/homeassistant-bcontroller",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/Jerry0022/homeassistant-bcontroller/issues",
+  "issue_tracker": "https://github.com/JerryT2T/homeassistant-bcontroller/issues",
   "requirements": [
     "anthropic>=0.49.0",
     "binance-connector>=3.0.0",

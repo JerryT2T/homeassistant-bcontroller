@@ -150,7 +150,7 @@ class BControllerSensor(CoordinatorEntity[BControllerCoordinator], SensorEntity)
             "manufacturer": "BController",
             "model": "Autonomous Crypto Trader",
             "sw_version": "0.1.0",
-            "configuration_url": "https://github.com/Jerry0022/homeassistant-bcontroller",
+            "configuration_url": "https://github.com/JerryT2T/homeassistant-bcontroller",
         }
 
     @property
