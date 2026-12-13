@@ -1,7 +1,9 @@
 {
   "domain": "bcontroller",
   "name": "BController",
-  "codeowners": ["@JerryT2T"],
+  "codeowners": [
+    "@JerryT2T"
+  ],
   "config_flow": true,
   "dependencies": [],
   "documentation": "https://github.com/JerryT2T/homeassistant-bcontroller",
@@ -16,5 +18,5 @@
     "pandas-ta>=0.3.14b"
   ],
   "single_config_entry": true,
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
